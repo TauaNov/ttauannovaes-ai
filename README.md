@@ -14,5 +14,3 @@ Write a short and simple GitHub profile bio in English. Mention that I am a prog
 
 ---
 [![](https://komarev.com/ghpvc/?username=ttauannovaes-ai&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
