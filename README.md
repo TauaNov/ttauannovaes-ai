@@ -11,5 +11,3 @@ I'm Taua! I'm a programmer and a student, always learning and building new thing
 ![](https://streak-stats.demolab.com/?user=TauaNov&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=TauaNov&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
----
-[![](https://komarev.com/ghpvc/?username=TauaNov&icon=0&color=0)](https://visitcount.itsvg.in)
